@@ -35,6 +35,7 @@ Welcome your contribution, or [questions/suggestions on Discord](https://dsc.gg/
 - [Credit and Lending APIs](#credit-and-lending-apis)
 - [Identity verification APIs](#identity-verification-apis)
 - [FinTech API Aggregators](#fintech-api-aggregators)
+- [Open Datasets](#open-datasets)
 - [Creators to Follow](#creators-to-follow)
 
 <!-- CONTENT -->
@@ -128,6 +129,11 @@ Welcome your contribution, or [questions/suggestions on Discord](https://dsc.gg/
 ## FinTech API Aggregators
 
 - [Eko](https://github.com/ekoindia/eko-sdk-node) - Aggregator of all financial services APIs into one SDK.
+
+
+## Open Datasets
+
+- [India Credit Card Changes](https://github.com/Qubera-Club/india-credit-card-changes) - Every fee, reward and lounge change Indian banks made to their credit cards since 2025, each row linked to the bank's official notice, as CSV and JSON under CC BY 4.0.
 
 
 ## Creators to Follow
