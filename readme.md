@@ -66,6 +66,7 @@ Welcome your contribution, or [questions/suggestions on Discord](https://dsc.gg/
 - [Canara Bank API](https://www.canarabank.in/) - Banking API that offers a range of banking products and services, including checking and savings accounts, loans, and more.
 - [Union Bank of India API](https://www.unionbankofindia.co.in/) - Banking API that offers a range of banking products and services, including checking and savings accounts, loans, and more.
 - [Bank of India API](https://www.bankofindia.co.in/) - Banking API that offers a range of banking products and services, including checking and savings accounts, loans, and more.
+- [AllRatesToday Bank Exchange Rate API](https://allratestoday.com/bank-exchange-rate-api/) - REST API for commercial bank forex buy and sell rates, covering 1,223 banks in 124 countries including SBI, HDFC Bank and ICICI Bank.
 
 ## Investment and Wealth Management APIs
 
