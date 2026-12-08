@@ -43,6 +43,7 @@ Welcome your contribution, or [questions/suggestions on Discord](https://dsc.gg/
 
 - [Paytm API](https://developer.paytm.com/) - Payment processing API that offers a range of payment and financial services, including mobile payments, e-commerce, and more.
 - [Google Pay API](https://developers.google.com/pay/api) - Payment processing API that offers a range of payment and financial services, including mobile payments, e-commerce, and more.
+- [IMBA Wallet Agent API](https://api-docs.imbawallet.com) - Ed25519-signed REST API & OpenAPI 3.0.3 / MCP infrastructure for programmatic USDT-funded virtual Visa/Mastercard card issuance (Apple Pay/Google Pay), global travel eSIMs, and ~20,000 digital gift cards.
 - [PhonePe API](https://www.phonepe.com/) - Payment processing API that offers a range of payment and financial services, including mobile payments, e-commerce, and more.
 - [Amazon Pay API](https://www.amazon.in/b?ie=UTF8&node=14343320031) - Payment processing API that offers a range of payment and financial services, including mobile payments, e-commerce, and more.
 - [MobiKwik API](https://www.mobikwik.com/) - Payment processing API that offers a range of payment and financial services, including mobile payments, e-commerce, and more.
