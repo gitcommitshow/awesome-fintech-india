@@ -52,6 +52,7 @@ Welcome your contribution, or [questions/suggestions on Discord](https://dsc.gg/
 - [Invariant](https://github.com/yavonalabs/invariant) - Open-source business invariant CLI engine to test Razorpay & Stripe webhook idempotency, duplicate retries, and DB post-conditions.
 - [Instamojo API](https://www.instamojo.com/) - Payment processing API that offers a range of payment and financial services, including mobile payments, e-commerce, and more.
 - [PayPal API](https://www.paypal.com/) - Payment processing API that offers a range of payment and financial services, including mobile payments, e-commerce, and more.
+- [The Story Desk India Payment Gateway & FX Calculators](https://thestorydesk.in/tools/india-payment-gateway-calculator) - Free, ungated simulators comparing Razorpay, Cashfree, and PayU take rates under zero-MDR UPI and 18% GST alongside USD-to-INR cross-border FX fees ([Stripe, Payoneer, Razorpay MoneySaver, Winvesta, Skydo, Xflow](https://thestorydesk.in/tools/cross-border-fx-calculator)) and RBI PA-CB caps.
 
 
 ## Banking APIs
