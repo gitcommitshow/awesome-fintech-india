@@ -66,6 +66,7 @@ Welcome your contribution, or [questions/suggestions on Discord](https://dsc.gg/
 - [Canara Bank API](https://www.canarabank.in/) - Banking API that offers a range of banking products and services, including checking and savings accounts, loans, and more.
 - [Union Bank of India API](https://www.unionbankofindia.co.in/) - Banking API that offers a range of banking products and services, including checking and savings accounts, loans, and more.
 - [Bank of India API](https://www.bankofindia.co.in/) - Banking API that offers a range of banking products and services, including checking and savings accounts, loans, and more.
+-  [IFSCMICRCODE API](https://ifscmicrcode.com/developers/) - Free IFSC and MICR lookup API, dataset and embeddable search widget for Indian bank branches, with no API key or signup.
 
 ## Investment and Wealth Management APIs
 
